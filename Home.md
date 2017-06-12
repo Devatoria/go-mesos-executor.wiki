@@ -1,0 +1,1 @@
+This is a custom container Apache Mesos executor written in Go, designed to be interfaced with whatever container engine (but actually working with Docker). This executor have a hooks management system, so you can run specific hooks at different steps of the container life. Please take a look at other documents to know more about the executor.
